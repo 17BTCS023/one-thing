@@ -1,6 +1,6 @@
 interface PageHeaderProps{
     title : string,
-    subtitle? : string
+    subtitle? : string,
 }
 
 export type {PageHeaderProps};

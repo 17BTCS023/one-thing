@@ -4,7 +4,10 @@ export default function Home() {
   return (
     <PageHeader 
           title="One Thing"
-          subtitle="Move forward just one thing at a time"
+          subtitle="Move forward just one step at a time"
     />
   );
 }
+
+ 
+ 
