@@ -1,24 +1,22 @@
 "use client";
 import { useState } from "react";
-import { HabbitCheckboxProps } from "@/types/interfaces/HabbitCheckBoxProps";
+import { HabitCheckboxProps } from "@/types/interfaces/HabitCheckboxProps";
 
-function HabbitCheckbox({label} : HabbitCheckboxProps){
+export function HabitCheckbox({label} : HabitCheckboxProps){
     const [isChecked, setIsChecked] = useState(false);
 
     return <>
         <input 
             type="checkbox" 
-            id="todo-checkbox" 
+            id={label} 
             checked={isChecked}
             onChange={(e) => setIsChecked(e.target.checked)}
             style={{accentColor : isChecked ? "green" : "grey"}} 
             />
         <label 
-            htmlFor="todo-checkbox"
+            htmlFor={label}
             style={{color : isChecked ? "green" : "grey"}} >
                 {label}
         </label>
     </>
 }
-
-export default HabbitCheckbox;

@@ -1,5 +1,6 @@
 import { PageHeaderProps } from "@/types/interfaces/PageHeaderProps";
-import HabbitCheckbox from "./HabbitCheckbox";
+import { HabitCheckbox } from "./HabitCheckbox";
+
 
 export function PageHeader( { title, subtitle} : PageHeaderProps ) {
     return (
@@ -7,7 +8,7 @@ export function PageHeader( { title, subtitle} : PageHeaderProps ) {
             <h1>{title}</h1>
             {subtitle && <p>{subtitle}</p>}
 
-            <HabbitCheckbox label="Gym" />
+            <HabitCheckbox label="Gym" />
 
         </>
     );
