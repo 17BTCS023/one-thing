@@ -9,6 +9,7 @@ export function PageHeader( { title, subtitle} : PageHeaderProps ) {
             {subtitle && <p>{subtitle}</p>}
 
             <HabitCheckbox label="Gym" />
+            <HabitCheckbox label="DSA" />
 
         </>
     );

@@ -5,8 +5,9 @@ import { HabitCheckboxProps } from "@/types/interfaces/HabitCheckboxProps";
 export function HabitCheckbox({label} : HabitCheckboxProps){
     const [isChecked, setIsChecked] = useState(false);
 
-    return <>
-        <input 
+    return (<>
+        <div>
+            <input 
             type="checkbox" 
             id={label} 
             checked={isChecked}
@@ -18,5 +19,6 @@ export function HabitCheckbox({label} : HabitCheckboxProps){
             style={{color : isChecked ? "green" : "grey"}} >
                 {label}
         </label>
-    </>
+        </div>
+    </>)
 }
