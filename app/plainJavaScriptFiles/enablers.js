@@ -1,22 +1,34 @@
-const habitsNames = ["Gym", "Learning", "Skin Care"];
-const state = [false, false, false];
+const habitsNames = [
+    {id: "Gym", label : "Gym", isChecked: true},
+    {id: "Learning", label : "Learning", isChecked: false},
+    {id: "Skin Care", label : "Skin Care", isChecked: false}
+];
 
 const habitsDiv = document.getElementById('habits');
 
-function handleClick(e){
-    console.log(e.target.id);
+window.handleToggle = function(e){
+    console.log(e);
 }
 
 function habits(habitsNames){
     for(let i = 0 ; i < habitsNames.length ; i++){
         const habitItem = `
-            <div id=${habitsNames[i]}>
-                <input type="checkbox" id="${habitsNames[i]}">
-                <label for="${habitsNames[i]}">${habitsNames[i]}</label>
-                <button onclick={() => handleClick(e)} >Toggle</button>
+            <div id="${habitsNames[i].id}-div">
+                <input 
+                    type="checkbox" 
+                    id="${habitsNames[i].id}"
+                    checked=${habitsNames[i].isChecked}
+                />
+                <label 
+                    for="${habitsNames[i].id}"
+                    >
+                        ${habitsNames[i].label}
+                </label>
+                <button id="${habitsNames[i].id}-btn" onclick={handleToggle(e)}> Toggle </button>
             </div>
         `;
         habitsDiv.insertAdjacentHTML("beforeend", habitItem);
+        document.getElementById()
     };
 
 }
